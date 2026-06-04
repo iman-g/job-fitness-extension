@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Job Fitness Analyzer",
+  "version": "1.0.0",
+  "description": "Analyze job postings against your CV and LinkedIn profile using Gemini AI.",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "options_ui": {
+    "page": "options/options.html",
+    "open_in_tab": true
+  },
+  "action": {
+    "default_title": "Job Fitness Analyzer",
+    "default_popup": "popup/popup.html"
+  }
+}

@@ -1,0 +1,23 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Dependencies
+node_modules/
+
+# Local database / config overrides
+*.env
+.env.local
+config.local.*
+local.config.*
+
+# Job history & local cache (stored in chrome.storage.local at runtime,
+# but guarded here in case any export or debug script writes them to disk)
+local_history.json
+job_applications_log.csv
+*.cache
+.cache/
